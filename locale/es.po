@@ -188,3 +188,23 @@ msgstr "Brainbow"
 msgctxt "view:brainbow.document:"
 msgid "Access"
 msgstr "Acceso"
+
+msgctxt "model:brainbow.document,string:"
+msgid "Brainbow Document"
+msgstr "Documento Brainbow"
+
+msgctxt "model:brainbow.document-reader-group,string:"
+msgid "Brainbow Document - Reader - Group"
+msgstr "Documento Brainbow - Grupo de lectores"
+
+msgctxt "model:brainbow.document-tag,string:"
+msgid "Brainbow Document - Tag"
+msgstr "Documento Brainbow - Etiqueta"
+
+msgctxt "model:brainbow.document-writer-group,string:"
+msgid "Brainbow Document - Writer - Group"
+msgstr "Documento Brainbow - Grupo de escritores"
+
+msgctxt "model:brainbow.tag,string:"
+msgid "Brainbow Tag"
+msgstr "Etiqueta Brainbow"
